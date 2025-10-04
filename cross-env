@@ -1,0 +1,10 @@
+
+Running 1 test using 1 worker
+
+[1A[2K[1/1] [chromium] › tests\menu-reclick-min.spec.ts:503:5 › Recorrido humano: Datos → Reclamo (sim) → Facturación (detalle+descarga 1x) → Medios de Pago → Mis datos → Atención → Manuales → Velocidad → Dashboard
+[1A[2K  1 passed (1.5m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report[39m
+[36m[39m

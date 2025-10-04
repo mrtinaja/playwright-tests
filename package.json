@@ -1,0 +1,17 @@
+{
+  "name": "metrotel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Recorrido e2e (demo humana) Metrotel",
+  "scripts": {
+    "test:menu": "playwright test tests/menu-reclick-min.spec.ts --project=chromium",
+    "test:menu:headed": "cross-env HEADED=true playwright test tests/menu-reclick-min.spec.ts --project=chromium --headed",
+    "test:menu:fast": "cross-env DEMO_SPEED=fast playwright test tests/menu-reclick-min.spec.ts --project=chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^17.2.2"
+  }
+}
